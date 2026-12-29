@@ -22,7 +22,7 @@ Table of contents
 Implementations
 =================
 
-BinaryCIF is currently available as TypeScript (JavaScript), Java, and Python.
+BinaryCIF is currently available as TypeScript (JavaScript), Java, Python, and Rust.
 
 - TypeScript implementation is part of the [Mol* project](https://github.com/molstar/molstar) (the original implementation of the BinaryCIF format is the [CIFTools.js library](https://github.com/dsehnal/CIFTools.js)).
 - [Mol* ciftools](https://github.com/molstar/ciftools) are available as a standalone library/tools for conversion of text CIF to BinaryCIF.
@@ -30,6 +30,8 @@ BinaryCIF is currently available as TypeScript (JavaScript), Java, and Python.
 - Python implementations:
    - [rcsb/py-mmcif](https://github.com/rcsb/py-mmcif) and higher level library wrapping the same package: [rcsb/py-rcsb_utils_io](https://github.com/rcsb/py-rcsb_utils_io)
    - [Biotite](https://github.com/biotite-dev/biotite) since version `0.40.0` (see [release notes](https://github.com/biotite-dev/biotite/releases/tag/v0.40.0))
+   - [open-bcif](https://github.com/elkins-lab/open-bcif), which reads and writes BinaryCIF as numpy arrays and pandas DataFrames
+- Rust implementation is available at [elkins-lab/open-bcif](https://github.com/elkins-lab/open-bcif), with a command-line tool.
 
 Principles
 ==========
